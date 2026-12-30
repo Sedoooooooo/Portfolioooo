@@ -2,6 +2,8 @@
 
 A personal software engineering portfolio that pairs an editorial profile with an optional first-person 3D world. It presents selected experience, projects, and technical skills, while letting visitors explore a mountain path and glass observatory.
 
+**Live site:** [portfolioooo-seven-taupe.vercel.app](https://portfolioooo-seven-taupe.vercel.app/)
+
 ## What’s inside
 
 - Responsive portfolio pages for profile, experience, selected work, skills, and contact.
