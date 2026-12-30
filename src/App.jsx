@@ -99,7 +99,9 @@ function InfoContent({ panel }) {
           </div>
           <div>
             <span>UNIVERSITY</span>
-            <strong>PUP Santa Rosa Branch</strong>
+            <strong>
+              Polytechnic University of the Philippines - Santa Rosa Campus
+            </strong>
           </div>
           <div>
             <span>CERTIFICATE</span>
@@ -173,7 +175,7 @@ function InfoContent({ panel }) {
         </article>
         <article className="case-study">
           <span className="case-index">02 / PROFESSIONAL EXPERIENCE</span>
-          <h3>Healthcare integrations & performance</h3>
+          <h3>Healthcare Integrations & Performance</h3>
           <p>
             Production work across PhilHealth API integrations, claim
             validation, modernization, and query optimization. Employer-owned
