@@ -734,7 +734,7 @@ function App() {
         </section>
 
         <footer className="site-footer">
-          <span>© 2026 Blessed King M. Redondo</span>
+          <span>© 2027 Blessed King M. Redondo</span>
           <span>Built for curiosity. Designed for clarity.</span>
           <div>
             <a
